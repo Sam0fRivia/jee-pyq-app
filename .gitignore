@@ -1,0 +1,30 @@
+# Databases & runtime state
+/pyq_db
+/user_data.db
+
+# Large question DB
+/jee_pyq_db.json
+/jee_pyq_db.cleaned.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+
+# Next.js build + cache
+frontend/.next/
+frontend/node_modules/
+frontend/tsconfig.tsbuildinfo
+
+# macOS
+.DS_Store
+
+# Design reference archives (binary, not useful in git)
+/stitch_persona_3_reload_ui_redesign.zip
+
+# Misc runtime artifacts
+/progress.json
+/progress.json.bak
+/app_settings.json
+/flagged_questions.json
